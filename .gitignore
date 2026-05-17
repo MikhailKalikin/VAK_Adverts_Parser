@@ -1,54 +1,11 @@
-# =========================
-# macOS
-# =========================
-.DS_Store
-.AppleDouble
-.LSOverride
-
-# =========================
-# Linux / temp
-# =========================
-*~
-*.swp
-*.swo
-*.tmp
-*.temp
-*.log
-
-# =========================
-# IDE
-# =========================
-.idea/
-.vscode/
-
-# =========================
-# Local environment
-# =========================
-.env
-.env.*
-!.env.example
-
-# =========================
-# Script output files
-# =========================
-vak_adverts_list.txt
-vak_adverts_list.csv
-vak_adverts_list.json
-output.txt
-result.txt
-results.txt
-
-# =========================
-# Archives
-# =========================
-*.zip
-*.tar
-*.tar.gz
-*.tgz
-
-# =========================
-# Shell history / local debug
-# =========================
-.history
-debug/
-tmp/
+﻿.venv/
+__pycache__/
+*.pyc
+debug_*.py
+debug_*.json
+debug_*.html
+build/
+dist/
+*.spec
+exports/
+logs/
